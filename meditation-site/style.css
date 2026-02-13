@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #f4eee4;
+    color: #3b2f2f;
+    text-align: center;
+}
+
+.hero {
+    background: #3b2f2f;
+    color: white;
+    padding: 60px 20px;
+}
+
+.nav {
+    background: #d8cfc4;
+    padding: 15px;
+}
+
+.nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #3b2f2f;
+    font-weight: bold;
+}
+
+.section {
+    padding: 50px 20px;
+}
+
+.alt {
+    background: #e8dfd4;
+}
+
+.footer {
+    background: #3b2f2f;
+    color: white;
+    padding: 20px;
+}
